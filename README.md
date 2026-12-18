@@ -113,8 +113,8 @@ Run the final two cells to display the Gantt chart and convergence plot directly
 
 - **Gantt chart** — shows the operations assigned to each machine, with their corresponding jobs, start times, and completion times.
 
-  ![Optimized production schedule](assets/img1.png)
+  ![Optimized production schedule](assets/gantt.png)
 
 - **Convergence plot** — shows the best makespan $C_{\max}$ found so far over successive generations.
 
-  ![Genetic algorithm convergence](assets/img2.png)
+  ![Genetic algorithm convergence](assets/convergence.png)
